@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>com.macwindowshare.app</string>
+    <key>CFBundleName</key>
+    <string>Mac Window Share</string>
+    <key>CFBundleDisplayName</key>
+    <string>Mac Window Share</string>
+    <key>CFBundleExecutable</key>
+    <string>MacWindowShare</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>2.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>发现并连接同一局域网内与你配对的 Mac，共享画面和输入。</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_mws-secure._tcp</string>
+    </array>
+    <key>LSUIElement</key>
+    <false/>
+</dict>
+</plist>
